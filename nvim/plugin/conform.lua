@@ -27,4 +27,17 @@ require("conform").setup({
 		nix = { "alejandra" },
 		yaml = { "yamlfmt" },
 	},
+	formatters = {
+		yamlfmt = {
+			args = {
+				"-formatter",
+				"retain_line_breaks_single=true",
+				"-formatter",
+				"trim_trailing_whitespace=true",
+				"-formatter",
+				"include_document_start=true",
+				"-",
+			},
+		},
+	},
 })
