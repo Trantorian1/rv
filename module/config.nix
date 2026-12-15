@@ -137,6 +137,9 @@
     # yaml
     yamlfmt
     yaml-language-server
+
+    # md
+    rumdl
   ];
 in {
   config.rv = let

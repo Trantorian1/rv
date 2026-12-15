@@ -26,6 +26,7 @@ require("conform").setup({
 		toml = { "taplo" },
 		nix = { "alejandra" },
 		yaml = { "yamlfmt" },
+		markdown = { "rumdl" },
 	},
 	formatters = {
 		yamlfmt = {
@@ -38,6 +39,9 @@ require("conform").setup({
 				"include_document_start=true",
 				"-",
 			},
+		},
+		rumdl = {
+			append_args = { "--config", "MD013.reflow=true" },
 		},
 	},
 })
